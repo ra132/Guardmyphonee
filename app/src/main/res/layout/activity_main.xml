@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#18182e">
+
+    <TextView
+        android:id="@+id/tvHeading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Apps to Lock"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ListView
+        android:id="@+id/listViewApps"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:dividerHeight="10dp"
+        android:layout_margin="10dp"
+        app:layout_constraintTop_toBottomOf="@+id/tvHeading"
+        app:layout_constraintBottom_toTopOf="@+id/buttonLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Bottom Button Layout -->
+    <LinearLayout
+        android:id="@+id/buttonLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Button
+            android:id="@+id/btnSaveSelection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Selection"
+            android:backgroundTint="#D1B3FF"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnSetPin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Set Lock PIN"
+            android:backgroundTint="#D1B3FF"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+        <Button
+            android:id="@+id/btnEmailSetup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Set Email"
+            android:layout_marginTop="16dp"/>
+        <Button
+            android:id="@+id/btnIntruderHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Intruder History"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#FFCDD2"
+            android:textColor="#000000" />\
+        <Button
+            android:id="@+id/btnHowToUse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How to Use GuardMyPhone"
+            android:layout_marginTop="12dp" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

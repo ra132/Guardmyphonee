@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GuardMyPhone</string>
+    <string name="enter_pin">Enter 4-digit PIN</string>
+    <string name="confirm_pin">Confirm PIN</string>
+</resources>
